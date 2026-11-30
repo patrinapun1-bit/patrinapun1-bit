@@ -11,7 +11,7 @@ Information Systems student at **UMBC** (graduating Fall 2027) working at the in
 | [Quantum-Sector Market Analytics Pipeline](https://github.com/patrinapun1-bit/quantum-market-pipeline) | Automated pipeline tracking quantum computing stocks vs. market benchmarks, with data validation, a live Shiny dashboard, and QAOA vs. classical portfolio optimization | Python, MySQL, R Shiny, Qiskit, GitHub Actions |
 | [Digital Habits Regression Analysis](https://github.com/patrinapun1-bit/digital-habits-regression) | Regression on 500K student records; found and fixed severe multicollinearity (VIF 32 → 5), validated with 5-fold CV | Python, pandas, scikit-learn, statsmodels |
 | [Library Management System](https://github.com/patrinapun1-bit/library-management-sql) | Relational database for loans, members, staff, and fines, with analytical join and aggregation queries | SQL |
-| [Adventure Game](https://github.com/patrinapun1-bit/java-adventure-game) · [StudentSet](https://github.com/patrinapun1-bit/java-studentset) | Object-oriented Java console programs | Java |
+| [Java Projects](https://github.com/patrinapun1-bit/java-projects) | Object-oriented Java console programs: a trivia adventure game and a student resource simulator | Java |
 
 ## Research
 

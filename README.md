@@ -15,7 +15,7 @@ Information Systems student at **UMBC** (graduating Fall 2027) working at the in
 
 ## Research
 
-- **Quantum encoding of triple-negative breast cancer features** (CRA DREU-QIS, 2026): angle encoding of clinical features, connected to SHAP analysis
+- **[Quantum encoding of triple-negative breast cancer features](https://github.com/patrinapun1-bit/tnbc-quantum-encoding)** (CRA DREU-QIS, 2026): angle encoding of clinical features, connected to SHAP analysis
 - **LLM bias:** whether LLMs can generate culturally relevant computer science explanations
 - **AI and healthcare workforce outcomes:** nurse burnout and scheduling
 

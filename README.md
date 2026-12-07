@@ -1,8 +1,6 @@
-# Hi, I'm Patrina 👋
+# Hi, I'm Patrina 
 
 Information Systems student at **UMBC** (graduating Fall 2027) working at the intersection of data analytics, databases, and quantum computing. Undergraduate researcher in two labs and a CRA DREU-QIS Summer Researcher (2026).
-
-🎯 Looking for **2027 data science internships**.
 
 ## Featured projects
 

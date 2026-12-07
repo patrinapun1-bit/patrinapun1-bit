@@ -9,6 +9,7 @@ Information Systems student at **UMBC** (graduating Fall 2027) working at the in
 | Project | What it does | Stack |
 |---|---|---|
 | [Quantum-Sector Market Analytics Pipeline](https://github.com/patrinapun1-bit/quantum-market-pipeline) | Automated pipeline tracking quantum computing stocks vs. market benchmarks, with data validation, a live Shiny dashboard, and QAOA vs. classical portfolio optimization | Python, MySQL, R Shiny, Qiskit, GitHub Actions |
+| [MEPS High-Cost Healthcare Prediction](https://github.com/patrinapun1-bit/meps-high-cost-prediction) | Predicts top-5% healthcare spenders from national survey data; adding chronic conditions raised PR-AUC by 59% to 81% across logistic regression, decision tree, and random forest | Python, pandas, scikit-learn |
 | [Digital Habits Regression Analysis](https://github.com/patrinapun1-bit/digital-habits-regression) | Regression on 500K student records; found and fixed severe multicollinearity (VIF 32 → 5), validated with 5-fold CV | Python, pandas, scikit-learn, statsmodels |
 | [Library Management System](https://github.com/patrinapun1-bit/library-management-sql) | Relational database for loans, members, staff, and fines, with analytical join and aggregation queries | Oracle SQL |
 | [Java Projects](https://github.com/patrinapun1-bit/java-projects) | Object-oriented Java console programs: a trivia adventure game and a student resource simulator | Java |
